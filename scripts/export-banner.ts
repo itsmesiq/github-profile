@@ -104,7 +104,7 @@ async function main() {
                 '[s1][p]paletteuse=dither=bayer',
             ].join(',');
 
-            await execFileAsync('ffmped', [
+            await execFileAsync('ffmpeg', [
                 '-y',
                 '-i',
                 videoPath,
